@@ -8,6 +8,8 @@ venv/
 .venv/
 *.db
 *.db.bak
+*.db-wal
+*.db-shm
 *.sqlite3
 email_log.txt
 *.log
